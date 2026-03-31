@@ -115,7 +115,7 @@ class EnhancedDetectionService:
             "url": url,
             "domain": domain,
             "prediction": prediction,
-            "confidence": int(abs(final_score - 0.5) * 200),
+            "confidence": round(abs(final_score - 0.5) * 2, 4),
             "risk_score": int(final_score * 100),
             "threat_level": threat_level,
             "scan_time_ms": latency_ms,

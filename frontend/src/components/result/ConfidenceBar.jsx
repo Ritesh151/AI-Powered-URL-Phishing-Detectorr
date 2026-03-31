@@ -1,12 +1,13 @@
 import React from 'react';
+import { normalizeConfidence } from '../../utils/formatters';
 
 const ConfidenceBar = ({ confidence }) => {
-  const percentage = typeof confidence === 'number' ? Math.min(100, Math.max(0, confidence)) : 0;
+  const percentage = typeof confidence === 'number' ? Math.min(100, Math.max(0, normalizeConfidence(confidence))) : 0;
   return (
     <div>
       <div className="flex justify-between text-sm text-cyber-blue mb-2">
         <span>Confidence Score</span>
-        <span>{percentage}%</span>
+        <span>{percentage.toFixed(2)}%</span>
       </div>
       <div className="w-full bg-cyber-dark/50 rounded-full h-3 border border-cyber-green/30">
         <div

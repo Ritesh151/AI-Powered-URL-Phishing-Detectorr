@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { normalizeConfidence } from './utils/formatters';
 import { Shield, AlertTriangle, CheckCircle, Loader2, RefreshCw } from 'lucide-react';
 import RiskGauge from './RiskGauge';
 import ThreatBreakdown from './ThreatBreakdown';
@@ -195,10 +196,10 @@ const URLScanner: React.FC<Props> = ({ onScanComplete }) => {
 
                 {/* Stats */}
                 <div className="space-y-4">
-                  <div className="bg-gray-900/50 rounded-lg p-4">
-                    <p className="text-gray-400 text-sm">Confidence</p>
-                    <p className="text-3xl font-bold text-white">{result.confidence}%</p>
-                  </div>
+                    <div className="bg-gray-900/50 rounded-lg p-4">
+                      <p className="text-gray-400 text-sm">Confidence</p>
+                      <p className="text-3xl font-bold text-white">{normalizeConfidence(result.confidence).toFixed(2)}%</p>
+                    </div>
                   <div className="bg-gray-900/50 rounded-lg p-4">
                     <p className="text-gray-400 text-sm">Risk Score</p>
                     <p className="text-3xl font-bold text-white">{result.risk_score}/100</p>

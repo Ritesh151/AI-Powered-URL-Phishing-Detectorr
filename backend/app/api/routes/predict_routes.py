@@ -21,7 +21,7 @@ async def predict(request: PredictRequest):
         result = predict_phishing(request.url)
         response = {
             "prediction": "phishing" if result["is_phishing"] else "safe",
-            "confidence": float(result["confidence"]) * 100,
+            "confidence": float(result["confidence"]),
             "features": result["features"],
         }
         save_history(

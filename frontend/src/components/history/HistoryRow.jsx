@@ -1,4 +1,5 @@
 import React from 'react';
+import { normalizeConfidence } from '../../utils/formatters';
 
 const HistoryRow = ({ item }) => {
   const isPhishing = item.result === 'phishing';
@@ -10,7 +11,7 @@ const HistoryRow = ({ item }) => {
           {isPhishing ? 'Phishing' : 'Safe'}
         </span>
       </td>
-      <td className="px-4 py-3 text-white">{(item.confidence * 100).toFixed(1)}%</td>
+      <td className="px-4 py-3 text-white">{normalizeConfidence(item.confidence).toFixed(1)}%</td>
       <td className="px-4 py-3 text-cyber-blue">{item.timestamp ? new Date(item.timestamp).toLocaleDateString() : 'N/A'}</td>
     </tr>
   );

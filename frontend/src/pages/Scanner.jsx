@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
+import { normalizeConfidence } from '../utils/formatters';
 import { 
   FaShieldAlt, 
   FaSearch, 
@@ -378,7 +379,7 @@ const Scanner = () => {
                   </span>
                 </div>
                 <div className="mt-2 text-sm text-gray-500">
-                  Confidence: {Math.round((scan?.result?.confidence ?? 0) * 100)}%
+                  Confidence: {normalizeConfidence(scan?.result?.confidence ?? 0)}%
                 </div>
                 <button
                   onClick={(e) => {

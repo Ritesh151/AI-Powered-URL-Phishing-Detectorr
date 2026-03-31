@@ -79,7 +79,7 @@ class HybridDetectionService:
             "prediction": "Phishing"
             if final_score >= settings.model_threshold
             else "Safe",
-            "confidence": int(abs(final_score - 0.5) * 200),
+            "confidence": round(abs(final_score - 0.5) * 2, 4),
             "risk_score": int(final_score * 100),
             "threat_level": threat_level,
             "reasons": reasons,

@@ -663,3 +663,93 @@
 2026-03-31 22:28:46 | INFO | app | ==================================================
 2026-03-31 22:28:46 | INFO | app | Phishing URL Detector Ready!
 2026-03-31 22:28:46 | INFO | app | ==================================================
+2026-03-31 22:58:30 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 22:58:30 | INFO | app | Initializing database...
+2026-03-31 22:58:30 | INFO | app | Database initialized
+2026-03-31 22:58:30 | INFO | app | Initializing ML Model...
+2026-03-31 22:58:37 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 22:58:37 | INFO | app | ML Model loaded successfully
+2026-03-31 22:58:37 | INFO | app | ==================================================
+2026-03-31 22:58:37 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 22:58:37 | INFO | app | ==================================================
+2026-03-31 23:03:35 | INFO | app | Application shutdown complete
+2026-03-31 23:03:41 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:03:41 | INFO | app | Initializing database...
+2026-03-31 23:03:41 | INFO | app | Database initialized
+2026-03-31 23:03:41 | INFO | app | Initializing ML Model...
+2026-03-31 23:03:53 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:03:53 | INFO | app | ML Model loaded successfully
+2026-03-31 23:03:53 | INFO | app | ==================================================
+2026-03-31 23:03:53 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:03:53 | INFO | app | ==================================================
+2026-03-31 23:03:53 | INFO | app | Application shutdown complete
+2026-03-31 23:03:58 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:03:58 | INFO | app | Initializing database...
+2026-03-31 23:03:58 | INFO | app | Database initialized
+2026-03-31 23:03:58 | INFO | app | Initializing ML Model...
+2026-03-31 23:04:06 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:04:06 | INFO | app | ML Model loaded successfully
+2026-03-31 23:04:06 | INFO | app | ==================================================
+2026-03-31 23:04:06 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:04:06 | INFO | app | ==================================================
+2026-03-31 23:04:23 | INFO | app | Application shutdown complete
+2026-03-31 23:04:29 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:04:29 | INFO | app | Initializing database...
+2026-03-31 23:04:29 | INFO | app | Database initialized
+2026-03-31 23:04:29 | INFO | app | Initializing ML Model...
+2026-03-31 23:04:34 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:04:34 | INFO | app | ML Model loaded successfully
+2026-03-31 23:04:34 | INFO | app | ==================================================
+2026-03-31 23:04:34 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:04:34 | INFO | app | ==================================================
+2026-03-31 23:06:36 | INFO | app | Application shutdown complete
+2026-03-31 23:06:38 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:06:38 | INFO | app | Initializing database...
+2026-03-31 23:06:38 | INFO | app | Database initialized
+2026-03-31 23:06:38 | INFO | app | Initializing ML Model...
+2026-03-31 23:06:39 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:06:39 | INFO | app | ML Model loaded successfully
+2026-03-31 23:06:39 | INFO | app | ==================================================
+2026-03-31 23:06:39 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:06:39 | INFO | app | ==================================================
+2026-03-31 23:11:55 | INFO | app | Application shutdown complete
+2026-03-31 23:11:57 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:11:57 | INFO | app | Initializing database...
+2026-03-31 23:11:57 | INFO | app | Database initialized
+2026-03-31 23:11:57 | INFO | app | Initializing ML Model...
+2026-03-31 23:11:58 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:11:58 | INFO | app | ML Model loaded successfully
+2026-03-31 23:11:58 | INFO | app | ==================================================
+2026-03-31 23:11:58 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:11:58 | INFO | app | ==================================================
+2026-03-31 23:12:37 | INFO | app | Application shutdown complete
+2026-03-31 23:12:38 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:12:38 | INFO | app | Initializing database...
+2026-03-31 23:12:38 | INFO | app | Database initialized
+2026-03-31 23:12:38 | INFO | app | Initializing ML Model...
+2026-03-31 23:12:40 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:12:40 | INFO | app | ML Model loaded successfully
+2026-03-31 23:12:40 | INFO | app | ==================================================
+2026-03-31 23:12:40 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:12:40 | INFO | app | ==================================================
+2026-03-31 23:14:27 | INFO | app | Application shutdown complete
+2026-03-31 23:14:28 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:14:28 | INFO | app | Initializing database...
+2026-03-31 23:14:28 | INFO | app | Database initialized
+2026-03-31 23:14:28 | INFO | app | Initializing ML Model...
+2026-03-31 23:14:29 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:14:29 | INFO | app | ML Model loaded successfully
+2026-03-31 23:14:29 | INFO | app | ==================================================
+2026-03-31 23:14:29 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:14:29 | INFO | app | ==================================================
+2026-03-31 23:14:37 | INFO | app | Application shutdown complete
+2026-03-31 23:14:44 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 23:14:44 | INFO | app | Initializing database...
+2026-03-31 23:14:44 | INFO | app | Database initialized
+2026-03-31 23:14:44 | INFO | app | Initializing ML Model...
+2026-03-31 23:14:46 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 23:14:46 | INFO | app | ML Model loaded successfully
+2026-03-31 23:14:46 | INFO | app | ==================================================
+2026-03-31 23:14:46 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 23:14:46 | INFO | app | ==================================================
+2026-03-31 23:15:11 | INFO | app | Application shutdown complete

@@ -20,6 +20,9 @@ def predict_phishing(url: str) -> dict:
     probability = model.predict_proba([features_list])[0]
     confidence = float(max(probability))
 
+    if confidence > 1:
+        raise ValueError(f"Invalid confidence scaling: {confidence}")
+
     result = {
         "url": url,
         "is_phishing": bool(prediction),

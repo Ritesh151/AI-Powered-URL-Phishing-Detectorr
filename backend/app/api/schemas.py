@@ -45,7 +45,7 @@ class URLScanResponse(BaseModel):
     url: str
     domain: str
     prediction: PredictionResult
-    confidence: int = Field(ge=0, le=100)
+    confidence: float = Field(ge=0.0, le=1.0)
     risk_score: int = Field(ge=0, le=100)
     threat_level: ThreatLevel
     scan_time_ms: int
@@ -64,7 +64,7 @@ class URLScanResponse(BaseModel):
                 "url": "https://g00gle-secure-login.xyz/verify?account=update",
                 "domain": "g00gle-secure-login.xyz",
                 "prediction": "Phishing",
-                "confidence": 94,
+                "confidence": 0.94,
                 "risk_score": 89,
                 "threat_level": "High",
                 "scan_time_ms": 145,
