@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #007bff;
+  --danger-color: #dc3545;
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --text-color: #333;
+  --bg-color: #fff;
+  --font-family: 'Arial', sans-serif;
+  --border-radius: 4px;
+  --padding: 1rem;
+}

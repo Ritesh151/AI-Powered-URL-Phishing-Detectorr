@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: phishshield-api
+    ports:
+      - "8000:8000"
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - LOG_LEVEL=INFO
+      - DEBUG=false
+    volumes:
+      - ./backend/model:/app/model
+      - ./backend/logs:/app/logs
+      - ./backend/cache:/app/cache
+    depends_on:
+      - redis
+    networks:
+      - phishshield-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: phishshield-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    networks:
+      - phishshield-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: phishshield-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./docker/prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus-data:/prometheus
+    networks:
+      - phishshield-network
+    restart: unless-stopped
+
+networks:
+  phishshield-network:
+    driver: bridge
+
+volumes:
+  redis-data:
+  prometheus-data:

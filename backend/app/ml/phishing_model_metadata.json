@@ -1,0 +1,13 @@
+{
+  "model_type": "RandomForestClassifier",
+  "features_count": 12,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "classes": [
+    "safe",
+    "phishing"
+  ],
+  "training_time": "2026-03-31 22:27:34"
+}

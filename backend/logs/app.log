@@ -1,0 +1,665 @@
+2026-03-31 21:02:03 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:02:03 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:02:09 | INFO | ml_model | Model loaded successfully: unknown
+2026-03-31 21:02:09 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:02:09 | INFO | ml_model | Model already loaded
+2026-03-31 21:02:09 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:02:09 | INFO | app | ==================================================
+2026-03-31 21:02:09 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:02:09 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:02:09 | INFO | app | ==================================================
+2026-03-31 21:02:09 | INFO | app | Application shutdown complete
+2026-03-31 21:02:14 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:02:14 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:02:15 | INFO | ml_model | Model loaded successfully: unknown
+2026-03-31 21:02:15 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:02:15 | INFO | ml_model | Model already loaded
+2026-03-31 21:02:15 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:02:15 | INFO | app | ==================================================
+2026-03-31 21:02:15 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:02:15 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:02:15 | INFO | app | ==================================================
+2026-03-31 21:02:31 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:31 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:31 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:02:36 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:36 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:42 | INFO | security | SCAN_REQUEST | url=http://paypa1-secure.xyz/verify | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:42 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:42 | WARNING | security | THREAT_DETECTED | url=http://paypa1-secure.xyz/verify | type=Medium | risk=60.00
+2026-03-31 21:02:42 | INFO | security | SCAN_REQUEST | url=https://faceb00k-help.com/security | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:42 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:42 | WARNING | threat_intel | Blacklist match: faceb00k-help.com
+2026-03-31 21:02:42 | WARNING | security | THREAT_DETECTED | url=https://faceb00k-help.com/security | type=Critical | risk=95.00
+2026-03-31 21:02:42 | INFO | security | SCAN_REQUEST | url=https://amazon-verify.tk/update | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:42 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:42 | WARNING | security | THREAT_DETECTED | url=https://amazon-verify.tk/update | type=Medium | risk=60.00
+2026-03-31 21:02:42 | INFO | security | SCAN_REQUEST | url=http://malicious-site.xyz/login | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:42 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:52 | INFO | security | SCAN_REQUEST | url=not-a-url | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:52 | WARNING | security | MALFORMED_REQUEST | ip=127.0.0.1 | reason=URL must include a scheme (http:// or https://)
+2026-03-31 21:02:52 | INFO | security | SCAN_REQUEST | url=https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:52 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:52 | INFO | security | SCAN_REQUEST | url=https://example.com/page%20with%20spaces?id=%3Dtest | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:02:52 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:58 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:58 | WARNING | threat_intel | Blacklist match: google.com
+2026-03-31 21:02:58 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:02:58 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:05 | INFO | security | SCAN_REQUEST | url=https://paypa1-secure.xyz/verify | ip=127.0.0.1 | ua=curl/8.18.0
+2026-03-31 21:03:05 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:05 | WARNING | security | THREAT_DETECTED | url=https://paypa1-secure.xyz/verify | type=Medium | risk=60.00
+2026-03-31 21:03:20 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | INFO | ml_model | Model loaded successfully: unknown
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://paypa1-secure.com/login | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | WARNING | threat_intel | Blacklist match: paypa1-secure.com
+2026-03-31 21:03:21 | WARNING | security | THREAT_DETECTED | url=https://paypa1-secure.com/login | type=Critical | risk=95.00
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://amaz0n-verify.com/account | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | WARNING | threat_intel | Blacklist match: amaz0n-verify.com
+2026-03-31 21:03:21 | WARNING | security | THREAT_DETECTED | url=https://amaz0n-verify.com/account | type=Critical | risk=95.00
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://faceb00k-help.com/security | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | WARNING | threat_intel | Blacklist match: faceb00k-help.com
+2026-03-31 21:03:21 | WARNING | security | THREAT_DETECTED | url=https://faceb00k-help.com/security | type=Critical | risk=95.00
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | WARNING | threat_intel | Blacklist match: google.com
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://exаmple.com | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | ERROR | enhanced_detection | Homograph layer error: module 'unicodedata' has no attribute 'script'
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://example.com/page%20with%20spaces?id=%3Dtest | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://test.com | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://google.com | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | INFO | security | SCAN_REQUEST | url=https://unique-test-4647061790964165840.com | ip=testclient | ua=testclient
+2026-03-31 21:03:21 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:03:22 | INFO | security | SCAN_REQUEST | url=https://unique-test-4647061790964165840.com | ip=testclient | ua=testclient
+2026-03-31 21:04:34 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | ml_model | Model loaded successfully: unknown
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:35 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:04:43 | INFO | security | SCAN_REQUEST | url=https://google.com | ip=testclient | ua=testclient
+2026-03-31 21:04:44 | INFO | ml_model | Model loaded successfully: unknown
+2026-03-31 21:04:44 | ERROR | ml_model | Prediction error: X has 51 features, but RandomForestClassifier is expecting 8 features as input.
+2026-03-31 21:04:44 | WARNING | threat_intel | Blacklist match: google.com
+2026-03-31 21:04:44 | WARNING | security | THREAT_DETECTED | url=https://google.com | type=Critical | risk=95.00
+2026-03-31 21:06:06 | INFO | app | Application shutdown complete
+2026-03-31 21:06:23 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:06:23 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:06:24 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:06:24 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:06:24 | INFO | app | ==================================================
+2026-03-31 21:06:24 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:06:24 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:06:24 | INFO | app | ==================================================
+2026-03-31 21:06:39 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:06:39 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:06:40 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:06:40 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:06:40 | INFO | app | ==================================================
+2026-03-31 21:06:40 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:06:40 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:06:40 | INFO | app | ==================================================
+2026-03-31 21:06:44 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=127.0.0.1 | ua=python-requests/2.32.5
+2026-03-31 21:06:44 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:06:44 | INFO | security | SCAN_REQUEST | url=https://www.google.com | ip=127.0.0.1 | ua=python-requests/2.32.5
+2026-03-31 21:06:49 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:50 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:06:51 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:16 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:07:17 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:07:17 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:18 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:24 | INFO | security | SCAN_REQUEST | url=https://google.com | ip=testclient | ua=testclient
+2026-03-31 21:07:41 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | WARNING | security | THREAT_DETECTED | url=http://g00gle-login.tk/secure | type=Medium | risk=60.00
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:43 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=http://g00gle-login.tk/secure | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://www.google.com/search?q=test | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://paypa1-secure.com/login | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | WARNING | security | THREAT_DETECTED | url=https://paypa1-secure.com/login | type=Critical | risk=95.00
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://amaz0n-verify.com/account | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | WARNING | security | THREAT_DETECTED | url=https://amaz0n-verify.com/account | type=Critical | risk=95.00
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://exаmple.com | ip=testclient | ua=testclient
+2026-03-31 21:07:44 | ERROR | enhanced_detection | Homograph layer error: module 'unicodedata' has no attribute 'script'
+2026-03-31 21:07:44 | INFO | security | SCAN_REQUEST | url=https://example.com/page%20with%20spaces?id=%3Dtest | ip=testclient | ua=testclient
+2026-03-31 21:07:45 | INFO | security | SCAN_REQUEST | url=https://test.com | ip=testclient | ua=testclient
+2026-03-31 21:07:45 | INFO | security | SCAN_REQUEST | url=https://google.com | ip=testclient | ua=testclient
+2026-03-31 21:07:45 | INFO | security | SCAN_REQUEST | url=https://unique-test-phishshield.com | ip=testclient | ua=testclient
+2026-03-31 21:07:45 | INFO | security | SCAN_REQUEST | url=https://unique-test-phishshield.com | ip=testclient | ua=testclient
+2026-03-31 21:54:52 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:54:52 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:54:52 | WARNING | app | Some models may not be loaded: No module named 'sklearn'
+2026-03-31 21:54:52 | INFO | app | ==================================================
+2026-03-31 21:54:52 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:54:52 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:54:52 | INFO | app | ==================================================
+2026-03-31 21:56:34 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:56:34 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:56:39 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:56:39 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:56:39 | INFO | app | ==================================================
+2026-03-31 21:56:39 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:56:39 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:56:39 | INFO | app | ==================================================
+2026-03-31 21:56:39 | INFO | app | Application shutdown complete
+2026-03-31 21:56:54 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:56:54 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:56:55 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:56:55 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:56:55 | INFO | app | ==================================================
+2026-03-31 21:56:55 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:56:55 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:56:55 | INFO | app | ==================================================
+2026-03-31 21:56:55 | INFO | app | Application shutdown complete
+2026-03-31 21:57:39 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:57:39 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:57:43 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:57:43 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:57:43 | INFO | app | ==================================================
+2026-03-31 21:57:43 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:57:43 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:57:43 | INFO | app | ==================================================
+2026-03-31 21:57:43 | INFO | app | Application shutdown complete
+2026-03-31 21:58:06 | INFO | app | Application shutdown complete
+2026-03-31 21:59:12 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 21:59:12 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 21:59:13 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 21:59:13 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 21:59:13 | INFO | app | ==================================================
+2026-03-31 21:59:13 | INFO | app | PhishShield AI Ready!
+2026-03-31 21:59:13 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 21:59:13 | INFO | app | ==================================================
+2026-03-31 22:01:08 | INFO | app | Application shutdown complete
+2026-03-31 22:01:11 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 22:01:11 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 22:01:13 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 22:01:13 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 22:01:13 | INFO | app | ==================================================
+2026-03-31 22:01:13 | INFO | app | PhishShield AI Ready!
+2026-03-31 22:01:13 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 22:01:13 | INFO | app | ==================================================
+2026-03-31 22:01:29 | INFO | security | SCAN_REQUEST | url=https://www.instagram.com/itz_ritesh_1510/ | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:01:47 | INFO | security | SCAN_REQUEST | url=https://www.instagram.com/itz_ritesh_1510/ | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:02:51 | INFO | app | Application shutdown complete
+2026-03-31 22:02:52 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 22:02:52 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 22:02:53 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 22:02:53 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 22:02:53 | INFO | app | ==================================================
+2026-03-31 22:02:53 | INFO | app | PhishShield AI Ready!
+2026-03-31 22:02:53 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 22:02:53 | INFO | app | ==================================================
+2026-03-31 22:03:22 | INFO | security | SCAN_REQUEST | url=file:///home/ritesh/Downloads/Himshila-Sky-Brochure.pdf | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:03:22 | WARNING | security | MALFORMED_REQUEST | ip=127.0.0.1 | reason=Invalid scheme: file
+2026-03-31 22:03:50 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 22:03:50 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 22:03:52 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 22:03:52 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 22:03:52 | INFO | app | ==================================================
+2026-03-31 22:03:52 | INFO | app | PhishShield AI Ready!
+2026-03-31 22:03:52 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 22:03:52 | INFO | app | ==================================================
+2026-03-31 22:03:57 | INFO | security | SCAN_REQUEST | url=https://www.google.com | ip=127.0.0.1 | ua=curl/8.19.0
+2026-03-31 22:04:18 | INFO | security | SCAN_REQUEST | url=https://www.instagram.com/itz_ritesh_1510/ | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:04:47 | INFO | security | SCAN_REQUEST | url=https://www.linkedin.com/in/ritesh-gajjar/ | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:04:52 | INFO | app | Application shutdown complete
+2026-03-31 22:12:41 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 22:12:41 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 22:12:43 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 22:12:43 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 22:12:43 | INFO | app | ==================================================
+2026-03-31 22:12:43 | INFO | app | PhishShield AI Ready!
+2026-03-31 22:12:43 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 22:12:43 | INFO | app | ==================================================
+2026-03-31 22:16:28 | INFO | app | Starting PhishShield AI v2.0.0
+2026-03-31 22:16:28 | INFO | app | Initializing 5-Layer Detection Engine...
+2026-03-31 22:16:32 | INFO | enhanced_detection | Initializing 5-layer detection engine...
+2026-03-31 22:16:32 | INFO | enhanced_detection | All detection layers initialized
+2026-03-31 22:16:32 | INFO | app | ==================================================
+2026-03-31 22:16:32 | INFO | app | PhishShield AI Ready!
+2026-03-31 22:16:32 | INFO | app | Layers Active: ML | Deep Learning | Heuristics | Brand | Threat Intel
+2026-03-31 22:16:32 | INFO | app | ==================================================
+2026-03-31 22:16:32 | INFO | app | Application shutdown complete
+2026-03-31 22:18:01 | INFO | security | SCAN_REQUEST | url=https://chatgpt.com/c/69cbf7c3-4108-8323-b796-19fb196e635c | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:18:13 | INFO | security | SCAN_REQUEST | url=https://www.instagram.com/itz_ritesh_1510/ | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:18:23 | INFO | security | SCAN_REQUEST | url=https://www.instagram.com/klghdflkgjhfsl;gk | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:23:00 | INFO | security | SCAN_REQUEST | url=https://chatgpt.com/c/69cbf7c3-4108-8323-b796-19fb196e635c | ip=127.0.0.1 | ua=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36
+2026-03-31 22:27:39 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 22:27:39 | INFO | app | Initializing database...
+2026-03-31 22:27:39 | INFO | app | Database initialized
+2026-03-31 22:27:39 | INFO | app | Initializing ML Model...
+2026-03-31 22:27:40 | ERROR | app.core.logger | Error loading model: Path.replace() takes 2 positional arguments but 3 were given
+2026-03-31 22:27:40 | WARNING | app | Model may not be loaded: Path.replace() takes 2 positional arguments but 3 were given
+2026-03-31 22:27:40 | INFO | app | ==================================================
+2026-03-31 22:27:40 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 22:27:40 | INFO | app | ==================================================
+2026-03-31 22:27:40 | INFO | app | Application shutdown complete
+2026-03-31 22:28:03 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 22:28:18 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 22:28:23 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 22:28:23 | INFO | app | Initializing database...
+2026-03-31 22:28:23 | INFO | app | Database initialized
+2026-03-31 22:28:23 | INFO | app | Initializing ML Model...
+2026-03-31 22:28:25 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 22:28:25 | INFO | app | ML Model loaded successfully
+2026-03-31 22:28:25 | INFO | app | ==================================================
+2026-03-31 22:28:25 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 22:28:25 | INFO | app | ==================================================
+2026-03-31 22:28:31 | INFO | app | Application shutdown complete
+2026-03-31 22:28:44 | INFO | app | Starting Phishing URL Detector v1.0.0
+2026-03-31 22:28:44 | INFO | app | Initializing database...
+2026-03-31 22:28:44 | INFO | app | Database initialized
+2026-03-31 22:28:44 | INFO | app | Initializing ML Model...
+2026-03-31 22:28:46 | INFO | app.core.logger | Model loaded from /run/media/ritesh/Project Data/AI Projects/AI Phishing URL Detector/backend/app/ml/phishing_model.pkl
+2026-03-31 22:28:46 | INFO | app | ML Model loaded successfully
+2026-03-31 22:28:46 | INFO | app | ==================================================
+2026-03-31 22:28:46 | INFO | app | Phishing URL Detector Ready!
+2026-03-31 22:28:46 | INFO | app | ==================================================

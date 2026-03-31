@@ -1,0 +1,22 @@
+[
+  {"name": "google", "aliases": ["g00gle", "googel", "gogle", "googl3", "goolge", "gooogle", "go0gle"]},
+  {"name": "facebook", "aliases": ["faceb00k", "fac3book", "facebok", "face-book", "facebook-", "fac3book"]},
+  {"name": "amazon", "aliases": ["amaz0n", "amazn", "amazn-", "amaz0n-", "aamazon", "amaz0n-"]},
+  {"name": "apple", "aliases": ["app1e", "aple", "apple-", "appie", "4pple"]},
+  {"name": "microsoft", "aliases": ["micros0ft", "microsft", "mircosoft", "microsoft-", "m1crosoft"]},
+  {"name": "paypal", "aliases": ["paypa1", "paypall", "paypal-", "paypaI", "payp4l"]},
+  {"name": "netflix", "aliases": ["netfllx", "netflix-", "netflx", "n3tflix", "netf1ix"]},
+  {"name": "bankofamerica", "aliases": ["bankofamer1ca", "bankofamerca", "bankofamerica-", "bankofameric4"]},
+  {"name": "chase", "aliases": ["chase-", "chas3", "chasse", "ch4se"]},
+  {"name": "wellsfargo", "aliases": ["wellsfarg0", "wellsfargo-", "wellsfarg0", "w3llsfargo"]},
+  {"name": "linkedin", "aliases": ["linkedln", "l1nkedin", "linkedin-", "1inkedin"]},
+  {"name": "twitter", "aliases": ["tw1tter", "twtter", "twitter-", "twltter"]},
+  {"name": "instagram", "aliases": ["1nstagram", "instagran", "instagram-", "inst4gram"]},
+  {"name": "dropbox", "aliases": ["dr0pbox", "dropb0x", "dropbox-", "dr0pb0x"]},
+  {"name": "adobe", "aliases": ["ad0be", "adob3", "adobe-", "4dobe"]},
+  {"name": "ebay", "aliases": ["eb4y", "e-bay", "ebay-", "3bay"]},
+  {"name": "spotify", "aliases": ["sp0tify", "spot1fy", "spotify-", "sp0t1fy"]},
+  {"name": "reddit", "aliases": ["r3ddit", "redd1t", "reddit-", "r3dd1t"]},
+  {"name": "youtube", "aliases": ["y0utube", "you-tube", "youtub3", "y0utub3"]},
+  {"name": "whatsapp", "aliases": ["wh4tsapp", "whats4pp", "whatsapp-", "wh4ts4pp"]}
+]

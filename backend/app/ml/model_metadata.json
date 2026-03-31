@@ -1,0 +1,16 @@
+{
+    "accuracy": 0.0,
+    "model_type": "RandomForestClassifier",
+    "features": [
+        "url_length",
+        "has_https",
+        "dot_count",
+        "slash_count",
+        "has_at_symbol",
+        "has_query_params",
+        "domain_length",
+        "has_suspicious_words"
+    ],
+    "dataset_size": 4,
+    "test_size": 1
+}

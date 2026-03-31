@@ -1,0 +1,5 @@
+url,is_phishing
+http://example.com,0
+http://safe-site.com,0
+http://phishing-bank.com,1
+http://fake-login.com,1
